@@ -1,1 +1,6 @@
-Welcome to the student-advising-portal wiki!
+## Definition of Ready
+* Clear
+* Business Value
+
+## Definition of Done
+* Acceptance Criteria
